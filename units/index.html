@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defilade Units & Buildings — Full List (Early Access, Dec 2026)</title>
+<meta name="description" content="All Defilade units and buildings named so far: rifle and AT squads, machine gunners, medics, tanks, IFVs, digger, FOB, outposts, trenches, mines, netting and more.">
+<link rel="canonical" href="https://defilade.395632882.workers.dev/units/">
+<style>
+
+:root{--bg:#0c0f0a;--bg2:#10150c;--panel:#141a0f;--panel2:#1a2113;--line:#2a3420;--line2:#3d4a2c;--ink:#e8e6d7;--muted:#a2a98b;--dim:#6f7759;--accent:#c7d86b;--accent2:#ff6a3d;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.68;font-size:16px;background-image:linear-gradient(rgba(42,52,32,.28) 1px,transparent 1px),linear-gradient(90deg,rgba(42,52,32,.28) 1px,transparent 1px);background-size:100% 64px,64px 100%;background-attachment:fixed}
+a{color:var(--accent)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header.hud{position:sticky;top:0;z-index:50;background:rgba(12,15,10,.95);border-bottom:1px solid var(--line)}
+header.hud .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 22px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand b{color:var(--accent);font-weight:700}
+.brand span{color:var(--dim)}
+nav.main a{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:15px;padding-bottom:2px;border-bottom:1px solid transparent}
+nav.main a:hover,nav.main a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.hero{position:relative;height:430px;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.02)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,15,10,.28) 0%,rgba(12,15,10,.55) 45%,rgba(12,15,10,.96) 100%)}
+.hero .htxt{position:absolute;left:0;right:0;bottom:0}
+.hero .htxt .wrap{padding-bottom:26px}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+.hero h1{font-size:34px;line-height:1.22;letter-spacing:-.3px;max-width:820px;text-shadow:0 2px 18px rgba(0,0,0,.8)}
+.hero p.lede{margin-top:10px;max-width:760px;color:#d5d9c3}
+main{padding-bottom:20px}
+.crumbs{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--dim);padding:20px 0 0;text-transform:uppercase}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--accent)}
+.pagehead{padding:10px 0 6px}
+.pagehead h1{font-size:31px;line-height:1.22;letter-spacing:-.3px;margin-bottom:10px}
+.lede{color:var(--muted);font-size:17px;max-width:780px}
+section.blk{margin:34px 0}
+h2{font-family:var(--mono);font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:12px;display:flex;align-items:baseline;gap:10px}
+h2 .idx{color:var(--accent);font-size:12px}
+h3{font-size:17px;margin:18px 0 6px;color:var(--ink)}
+p{color:var(--muted);margin-bottom:12px}
+p b,li b,td b{color:var(--ink)}
+ul,ol{color:var(--muted);padding-left:20px;margin-bottom:12px}
+li{margin-bottom:6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:22px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);padding:12px 14px;position:relative}
+.fact b{display:block;font-family:var(--mono);font-size:19px;color:var(--accent);letter-spacing:-.2px;line-height:1.3}
+.fact span{font-size:12px;color:var(--dim);display:block;margin-top:2px}
+.panel{position:relative;background:var(--panel);border:1px solid var(--line);padding:18px 20px;margin:14px 0}
+.panel::before{content:"";position:absolute;left:-1px;top:-1px;width:9px;height:9px;border-left:2px solid var(--accent);border-top:2px solid var(--accent)}
+.panel::after{content:"";position:absolute;right:-1px;bottom:-1px;width:9px;height:9px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent)}
+.note{border-left:3px solid var(--accent2);background:#1d140d;padding:11px 15px;font-size:14px;color:#e3cdb9;margin:14px 0}
+.note b{color:#ffb08d}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:12px 0 18px;background:var(--panel)}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);background:var(--panel2);font-weight:600;white-space:nowrap}
+td:first-child{white-space:nowrap}
+td b{font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:14px}
+.card{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);padding:16px 18px;position:relative;transition:border-color .12s}
+.card:hover{border-color:var(--accent)}
+.card b{display:block;color:var(--accent);font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.card span{display:block;color:var(--muted);font-size:14px}
+.card em{display:block;font-style:normal;color:var(--dim);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;margin-top:8px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px;margin-top:14px}
+.gallery figure{background:var(--panel);border:1px solid var(--line);padding:0}
+.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.gallery figcaption{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--dim);padding:8px 10px;text-transform:uppercase}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:10px 16px;text-decoration:none}
+.btn:hover{background:var(--accent);color:#11150c}
+.btn.alt{color:var(--muted);border-color:var(--line2)}
+.btn.alt:hover{background:var(--panel2);color:var(--ink)}
+.src{font-family:var(--mono);font-size:10px;letter-spacing:.06em;border:1px solid var(--line2);color:var(--dim);padding:1px 5px;white-space:nowrap;text-transform:uppercase}
+details.faq{border-bottom:1px solid var(--line);padding:12px 0}
+details.faq summary{cursor:pointer;color:var(--ink);font-weight:600;font-size:15.5px;list-style:none}
+details.faq summary::before{content:"+ ";color:var(--accent);font-family:var(--mono)}
+details.faq[open] summary::before{content:"− "}
+details.faq p{margin:8px 0 0;font-size:14.5px}
+.steps{counter-reset:step;list-style:none;padding:0}
+.steps li{position:relative;padding:0 0 14px 44px;margin:0;border-left:1px solid var(--line2);margin-left:14px}
+.steps li:last-child{border-left-color:transparent}
+.steps li::before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;left:-15px;top:0;background:var(--bg);border:1px solid var(--accent);color:var(--accent);font-family:var(--mono);font-size:11px;width:29px;height:29px;display:flex;align-items:center;justify-content:center}
+.steps li b{display:block;color:var(--ink)}
+.tips{counter-reset:tip;list-style:none;padding:0}
+.tips li{counter-increment:tip;position:relative;padding:0 0 12px 44px;border-bottom:1px dashed var(--line);margin-bottom:12px}
+.tips li::before{content:counter(tip,decimal-leading-zero);position:absolute;left:0;top:1px;font-family:var(--mono);font-size:12px;color:var(--accent);border:1px solid var(--line2);padding:2px 5px}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:22px 0 40px;font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;color:var(--dim)}
+footer p{margin-bottom:8px;font-size:11.5px;color:var(--dim)}
+footer a{color:var(--muted)}
+.toplink{display:inline-block;margin-top:18px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:720px){
+  .hero{height:360px}
+  .hero h1{font-size:25px}
+  .pagehead h1{font-size:24px}
+  header.hud .wrap{padding:10px 14px}
+  nav.main a{margin-left:10px;font-size:10.5px}
+  .wrap{padding:0 14px}
+  td:first-child{white-space:normal}
+}
+
+</style>
+</head>
+<body>
+<header class="hud">
+  <div class="wrap">
+    <a class="brand" href="/"><b>DEFILADE</b> <span>// FIELD MANUAL</span></a>
+    <nav class="main">
+      <a href="/how-to-play/">How to play</a>
+      <a href="/tips/">Tips</a>
+      <a href="/units/" class="on">Units</a>
+      <a href="/factions/">Factions</a>
+      <a href="/release-date/">Release</a>
+      <a href="/mods/">Mods</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Defilade Field Manual</a> / Units</nav>
+  <div class="pagehead">
+    <h1>Defilade Units &amp; Buildings</h1>
+    <p class="lede">Every squad, vehicle, emplacement and building that has been named by the developer or by players in week one. The Early Access roster is not final and the in-game tooltips are the authority — this page is the map, not the law.</p>
+  </div>
+
+  <div class="note"><b>How to read the source tags.</b> <span class="src">Steam</span> = named or described on the official Steam store page. <span class="src">Community</span> = named by players on r/DefiladeRTS in week one; the official name may differ. Numbers are deliberately not listed — Early Access balance moves.</div>
+
+  <section class="blk">
+    <h2><span class="idx">01</span>Infantry and squads</h2>
+    <table>
+      <thead><tr><th>Unit</th><th>Role</th><th>Notes</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td><b>Rifle squad</b></td><td>Assault / capture</td><td>Trained at the barracks. Takes points and pushes buildings; players send them in waves behind the trench line.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>AT squad</b></td><td>Anti-armour</td><td>Intercepts diggers and vehicles; also shoots down helicopters. Keep it in cover on the intercept path.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Machine gunner</b></td><td>Line defence</td><td>Cheap, quick to produce; mans outposts, bunkers and trenches.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>RPG unit</b></td><td>Anti-vehicle</td><td>Man the trench line instead of full squads. Rebels can stack RPG and AA units on any vehicle.</td><td><span class="src">Steam + Community</span></td></tr>
+        <tr><td><b>Sniper team</b></td><td>Long range</td><td>Deadly from a high, safe building.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Special forces</b></td><td>Elite infantry</td><td>Mentioned when players talk about healing squads at the tent — worth keeping alive.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Medic</b></td><td>Support</td><td>Carries a stretcher (official); if one medic is killed the other drags the casualty; a failed rescue draws a rope throw from another soldier. Three at a medic station keeps a squad in the fight.</td><td><span class="src">Steam + Community</span></td></tr>
+        <tr><td><b>Drone operator / pilot</b></td><td>Recon / strike</td><td>Flies drones (FPV); right-click to fly manually, Esc for expanded controls.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Observer</b></td><td>Targeting</td><td>Goes into outposts with mortars and gunners.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Runner</b></td><td>Support</td><td>Listed among outpost garrison options by players.</td><td><span class="src">Community</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="blk">
+    <h2><span class="idx">02</span>Vehicles</h2>
+    <table>
+      <thead><tr><th>Unit</th><th>Role</th><th>Notes</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td><b>Digger (excavator)</b></td><td>Engineering</td><td>Builds FOBs, outposts, trenches and structures. Faster than infantry across the map.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Supply lorry / truck</b></td><td>Logistics</td><td>Buys early and often; keeps construction and the FOB economy moving.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Tank</b></td><td>Heavy armour</td><td>First one behind the village, out of sight, to ambush the AI's first armoured push.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>IFV / APC (BMP, Bradley)</b></td><td>Mechanised</td><td>AI sends BMPs and vehicles into the counter-attack; players also run Bradleys/IFVs to escort the digger.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>AA vehicle</b></td><td>Anti-air</td><td>Shoots down drones (official Rebels can mount AA units on vehicles too).</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Ammo vehicle</b></td><td>Resupply</td><td>Keep it away from buildings your troops occupy — it explodes.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Ambulance</b></td><td>Medical</td><td>Pairs with the medical tent.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Helicopter</b></td><td>Air support</td><td>Mentioned in community advice — AT squads can shoot them down.</td><td><span class="src">Community</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="blk">
+    <h2><span class="idx">03</span>Buildings, fortifications and weapons</h2>
+    <table>
+      <thead><tr><th>Structure</th><th>Role</th><th>Notes</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td><b>FOB</b></td><td>Base &amp; economy</td><td>Generates money; upgrade it to unlock artillery. Anchors the trench line.</td><td><span class="src">Steam + Community</span></td></tr>
+        <tr><td><b>Outpost</b></td><td>Forward base</td><td>Pushes your line toward the capture points; garrisoned with gunner, medics, RPG, mortar, observer, drones.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Barracks</b></td><td>Production</td><td>Trains rifle and AT squads.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Trench line</b></td><td>Fortification</td><td>Complex trench systems you build freely (official); connect outposts and FOB.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Bunker / trench bunker</b></td><td>Cover</td><td>Troops automatically hide inside when artillery hits.</td><td><span class="src">Steam + Community</span></td></tr>
+        <tr><td><b>Tunnel network</b></td><td>Mobility</td><td>Official: tunnel systems feature; Rebels can dig advanced tunnel networks for guerrilla warfare.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Mines</b></td><td>Area denial</td><td>Listed among the official trench defences.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Barbed wire</b></td><td>Area denial</td><td>Official trench defence.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Tank traps</b></td><td>Anti-vehicle</td><td>Official trench defence.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Machine gun nest</b></td><td>Emplacement</td><td>Official trench defence.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Netting</b></td><td>Anti-drone</td><td>Official: protects positions from FPV drone strikes.</td><td><span class="src">Steam</span></td></tr>
+        <tr><td><b>Mortar</b></td><td>Indirect fire</td><td>Garrison option for outposts.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Howitzer / artillery</b></td><td>Indirect fire</td><td>Unlocked through the FOB; counter-battery and airburst shells.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>Medical tent / medic station</b></td><td>Healing</td><td>Right-click with a squad to heal and replenish.</td><td><span class="src">Community</span></td></tr>
+        <tr><td><b>IED &amp; land drone</b></td><td>Rebel explosive</td><td>Official: Rebels plant IEDs and use land drones that explode.</td><td><span class="src">Steam</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="blk">
+    <h2><span class="idx">04</span>How the AI soldiers fight</h2>
+    <p>This is the part the developer leads with: the infantry think and plan. Almost every object on the map — vehicles, standing or blown-off trees — is used as cover. They heal, plan rescues, garrison buildings and rooftops, fight in tunnel systems, and execute real-world drill-simulation tactics. Medics use stretchers; if a medic goes down the other medic drags the casualty, and if a rescuer is shot another soldier throws him a rope.</p>
+    <p>You can let them pick the drill with <b>Auto Decision Mode</b>, or switch it off and give the order yourself when speed matters.</p>
+  </section>
+
+<section class="blk"><h2><span class="idx">→</span>More from the manual</h2><div class="cards"><a class="card" href="/how-to-play/"><b>How to play</b><span>Put these units to work.</span></a>
+<a class="card" href="/tips/"><b>Tips</b><span>28 week-one lessons.</span></a>
+<a class="card" href="/factions/"><b>Factions</b><span>Rebel improvised gear explained.</span></a></div></section>
+</div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p>Unofficial fan field manual for Defilade (RBGames, 2026). Not affiliated with or endorsed by RBGames or Valve.</p>
+    <p>Sources: <a href="https://store.steampowered.com/app/5246700/Defilade/" rel="nofollow noopener" target="_blank">Defilade on Steam</a> (store page + appdetails API, fetched 16 Dec 2026), official Steam description, and community threads on <a href="https://www.reddit.com/r/DefiladeRTS/" rel="nofollow noopener" target="_blank">r/DefiladeRTS</a>. Screenshots belong to RBGames and are shown via Steam's public CDN.</p>
+    <p>Defilade is in Early Access: numbers, balance and the unit roster change with patches. Check the in-game tooltips and patch notes before you act on anything here.</p>
+  </div>
+</footer>
+</body>
+</html>
