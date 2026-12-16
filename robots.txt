@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://defilade.395632882.workers.dev/sitemap.xml
