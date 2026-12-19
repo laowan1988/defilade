@@ -30,4 +30,4 @@ Live: https://defilade.395632882.workers.dev/
 ## Rules
 
 - Early Access: nothing is final; do not invent numbers or unit names. Unit table tags every entry `Steam` or `Community`.
-- When patching, update the date line (“Updated 16 Dec 2026”) and the review count.
+- When patching, update the date line (“Updated 18 Dec 2026”) and the review count.
