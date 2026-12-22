@@ -1,0 +1,31 @@
+# Defilade Field Manual
+
+> Unofficial field manual for Defilade, a modern-day real-time strategy game from RBGames where every soldier uses cover on its own: how to play, tips, units, factions, release date and mods.
+
+Key facts:
+
+- Defilade launched in Steam Early Access on 15 December 2026 at $19.00 for Windows and macOS.
+- Developer: RBGames. Three factions: West, East and Rebels. Full audio in English and Simplified Chinese.
+- Core mechanic: a smart AI soldier system - soldiers take cover on their own instead of being click-positioned.
+- Steam user reviews: 5,162 as of 21 December 2026 (6 days after launch).
+- Version v0.1.256 (20 December 2026) added saved games; the demo was decommissioned on 19 December 2026.
+
+## Pages
+
+- [About — Defilade Field Manual](https://defilade.395632882.workers.dev/about/): About Defilade Field Manual: an unofficial fan guide to Defilade (RBGames, Early Access Dec 2026), its sources and disclaimer.
+- [Contact — Defilade Field Manual](https://defilade.395632882.workers.dev/contact/): Contact Defilade Field Manual: corrections, copyright requests and everything else.
+- [Defilade Factions — West, East & Rebels (What's Known)](https://defilade.395632882.workers.dev/factions/): Defilade factions guide: West, East and Rebels — confirmed details from the official Steam page, the Rebel tunnel and IED playstyle, and what is still unknown.
+- [Defilade How to Play — Beginner's Guide (Early Access)](https://defilade.395632882.workers.dev/how-to-play/): Step-by-step Defilade beginner guide: first five minutes, FOBs, outposts, trenches, supply, medics, squads and armour.
+- [Defilade Guide (2026) — How to Play, Tips, Units & Release](https://defilade.395632882.workers.dev/): Defilade fan field manual: how to play, 28 tips from week one, units, factions and release info. Early Access, out 15 Dec 2026 on Steam ($19).
+- [Defilade Mods — Steam Workshop Support & What Exists](https://defilade.395632882.workers.dev/mods/): Does Defilade have mods? As of 18 December 2026: no Steam Workshop, no mod tools, no verified mods. What we checked and where to watch.
+- [Privacy Policy — Defilade Field Manual](https://defilade.395632882.workers.dev/privacy-policy/): Privacy Policy for Defilade Field Manual: no accounts, server logs and Google advertising disclosures.
+- [Defilade Release Date, Price, Platforms & Demo (Dec 2026)](https://defilade.395632882.workers.dev/release-date/): Defilade is out now in Early Access: released 15 Dec 2026, $19 on Steam, Windows and macOS, English and Chinese audio, reviews, patches and save games.
+- [Terms of Use — Defilade Field Manual](https://defilade.395632882.workers.dev/terms/): Terms of Use for Defilade Field Manual: an independent fan site, Early Access information only, acceptable use and limitation of liability.
+- [Defilade Tips — 28 Tricks From Week One (Early Access)](https://defilade.395632882.workers.dev/tips/): Defilade tips for new players: difficulty, opening moves, trench defence, medics, drones, artillery and the mistakes to avoid.
+- [Defilade Units & Buildings — Full List (Early Access)](https://defilade.395632882.workers.dev/units/): All Defilade units and buildings named so far: rifle and AT squads, machine gunners, medics, tanks, IFVs, digger, FOB and more.
+
+## Notes
+
+- Independent fan guide, not affiliated with RBGames or Steam. Early Access means units, prices and balance change between patches.
+- Every page carries FAQPage JSON-LD mirrored from its visible FAQ; the home page also carries WebSite JSON-LD.
+- Rebuild: python build.py regenerates pages, sitemap.xml, JSON-LD and this llms.txt.
