@@ -8,7 +8,7 @@ Key facts:
 - Developer: RBGames. Three factions: West, East and Rebels. Full audio in English and Simplified Chinese.
 - Core mechanic: a smart AI soldier system - soldiers take cover on their own instead of being click-positioned.
 - Steam user reviews: 5,162 as of 21 December 2026 (6 days after launch).
-- Version v0.1.256 (20 December 2026) added saved games; the demo was decommissioned on 19 December 2026.
+- Seven patches in the first week: v0.1.256 (20 December 2026) added saved games; v0.1.261 (21 December 2026) brought back tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks. The standalone demo was decommissioned on 19 December 2026.
 
 ## Pages
 
