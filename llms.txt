@@ -8,7 +8,7 @@ Key facts:
 - Developer: RBGames. Three factions: West, East and Rebels. Full audio in English and Simplified Chinese.
 - Core mechanic: a smart AI soldier system - soldiers take cover on their own instead of being click-positioned.
 - Steam user reviews: 5,162 as of 21 December 2026 (6 days after launch).
-- Seven patches in the first week: v0.1.256 (20 December 2026) added saved games; v0.1.261 (21 December 2026) brought back tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks. The standalone demo was decommissioned on 19 December 2026.
+- Nine updates by 25 December 2026: v0.1.256 (20 Dec) added saved games; v0.1.261 (21 Dec) brought back tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks; the Christmas update (25 Dec) made big battles much faster, added Realistic Autumn V2 maps and pull-down refunds; v0.1.275 (25 Dec) added the GAMBIT AI commander. Infantry mode is coming to single player. The standalone demo was decommissioned on 19 December 2026.
 
 ## Pages
 
