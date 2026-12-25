@@ -206,7 +206,7 @@ home_body = """
   <div class="shade"></div>
   <div class="htxt">
     <div class="wrap">
-      <div class="kicker">Field Manual · Early Access · Updated 23 Dec 2026</div>
+      <div class="kicker">Field Manual · Early Access · Updated 26 Dec 2026</div>
       <h1>Defilade Guide — How to Play, Tips, Units &amp; Release Date</h1>
       <p class="lede">A modern-day real-time strategy game from RBGames where every soldier uses cover on its own. Out now in Early Access on Steam — $19, three factions, and a short tutorial that leaves you guessing. This is the manual the game does not give you.</p>
     </div>
@@ -221,14 +221,14 @@ home_body = """
     <div class="fact"><b>3</b><span>factions: West, East, Rebels</span></div>
     <div class="fact"><b>5,162</b><span>Steam user reviews (Dec 21)</span></div>
     <div class="fact"><b>EN / 简中</b><span>full audio on both</span></div>
-    <div class="fact"><b>8 days</b><span>since release at time of writing</span></div>
+    <div class="fact"><b>11 days</b><span>since release at time of writing</span></div>
   </div>
 
   <section class="blk">
     <h2><span class="idx">01</span>What kind of game is Defilade?</h2>
     <p><b>Defilade is a real-time strategy game set in the modern day</b>, built around what the developer calls a smart AI soldier system. Instead of you clicking each soldier into a firing position, the infantry think and plan on their own: nearly every object on the map — vehicles, standing or blown-off trees — becomes cover; they heal, plan rescues, garrison buildings and roofs, fight through tunnels and trenches, and medics carry casualties out on stretchers.</p>
     <p>Three factions — <b>West, East and Rebels</b> — fight across advanced trench warfare, urban combat and the desert plains. The Frontlines mode throws a massive, large-scale battle at you where the front line moves in real time. There is single-player, multiplayer with PvP and co-op, and the Rebels play like a wild card with improvised weapons, tunnel networks, IEDs and exploding land drones.</p>
-    <div class="note"><b>Early Access, 8 days old.</b> The game launched on 15 December 2026 and has shipped seven patches through v0.1.261 — highlights: KA-52 attack helicopter for East, Quick Match, ambulance medics, pop smoke, an in-game Wiki, tank/mortar balance (v0.1.250), saved games for single-player modes (v0.1.256) and, in v0.1.261, tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks. The standalone demo was decommissioned on 19 December 2026. Balance, AI difficulty and unit rosters keep changing — treat every number on this site as a snapshot of 23 December 2026.</div>
+    <div class="note"><b>Early Access, 11 days old.</b> The game launched on 15 December 2026 and has shipped nine updates through v0.1.275 — highlights: KA-52 attack helicopter for East, Quick Match, ambulance medics, pop smoke, an in-game Wiki, tank/mortar balance (v0.1.250), saved games for single-player modes (v0.1.256), tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks (v0.1.261), the Christmas speed update (25 Dec) and the GAMBIT AI commander (v0.1.275). The standalone demo was decommissioned on 19 December 2026. Balance, AI difficulty and unit rosters keep changing — treat every number on this site as a snapshot of 26 December 2026.</div>
   </section>
 
   <section class="blk">
@@ -265,8 +265,10 @@ home_body = """
   </section>
 
   <section class="blk" id="patch-notes">
-    <h2><span class="idx">05</span>Patch notes (16–21 Dec 2026)</h2>
+    <h2><span class="idx">05</span>Patch notes (16–25 Dec 2026)</h2>
     <ul>
+      <li><b>v0.1.275 (25 Dec):</b> <b>GAMBIT</b>, a new AI commander, is in the game for everyone — skirmish 1v1 to 3v3 and three-sided matches, single player and lobbies. He gathers his army before he attacks, comes around the side and raids your bases. All the older bots are still on the list; pick one with the arrows on the bot's seat.</li>
+      <li><b>Christmas update (25 Dec):</b> the biggest speed update so far — big battles run much faster (Defend and Frontlines now use a second core on Windows; about 6 GB free RAM, 8 GB on the largest maps). New <b>Realistic Autumn V2</b> map generator (lakes, hills, towns and a city; Classic is one arrow away). New explosions for artillery and carpet bombs. <b>PULL DOWN</b> your own buildings: press PULL DOWN twice, then select soldiers and right-click it — you get half of a building's cost back, a tower returns all that is left, and an outpost's soldiers rejoin your army. Army cap is off by default (still settable, including 35 and 50). Faster menus; online matches run on the host's PC; medics, ambulances, ATGM line-of-sight, squad pathing and multi-player loading fixes. Infantry mode is coming to single player next.</li>
       <li><b>v0.1.261 (21 Dec):</b> <b>tank Direct Fire</b> is back — select a tank, press F (or the Direct Fire button), aim with the mouse and left-click to fire one round where you point; right-click still drives it while aiming. Tanks now <b>reverse along a path you draw</b> (right-click and hold on the tank, drag behind it, release) almost as fast as forward. <b>Rebels can dig a tunnel barracks</b> into a tunnel wall — it trains squads 4 times slower and they come out underground. Also: crash fix for AMD Radeon RX 5000 cards, a hotkeys button at the top of options, soldiers run for nearby cover before going prone, units say why they cannot fire, river moves take the nearest bridge, IEDs set in 4 s (was 11 s), co-op orders fixed, bots no longer drive off your ammo trucks.</li>
       <li><b>v0.1.256 (20 Dec):</b> <b>saved games</b> — save a single-player match from the pause menu (SAVE GAME) and resume with LOAD GAME in skirmish, sandbox, FRONTLINES and DEFEND. Saves live under SINGLE PLAYER → SAVED GAMES; RECOVER PREVIOUS SAVE restores the prior copy. Saving is off in multiplayer.</li>
       <li><b>19 Dec:</b> the standalone <b>demo was decommissioned</b> — RBGames said it was too outdated to represent the Early Access build.</li>
@@ -326,7 +328,7 @@ howto_body = """
     <p style="font-size:12.5px;color:var(--dim)">Opening adapted from community write-ups by players ColeMidnight and CartridgeCrusader23 on r/DefiladeRTS (12 Dec 2026) plus official mechanics.</p>
   </section>
 
-  <div class="note"><b>Latest patch v0.1.261 (21 Dec 2026):</b> tanks can use <b>Direct Fire</b> again (select a tank, press F, aim with the mouse and left-click) and <b>reverse along a path you draw</b> (right-click and hold on the tank, drag behind it, release); Rebels can dig a <b>tunnel barracks</b> into a tunnel wall; soldiers run for nearby cover before going prone; IEDs set in 4 s. Saved games (v0.1.256) are still there: single-player matches save from the pause menu — SAVE GAME / LOAD GAME in skirmish, sandbox, FRONTLINES and DEFEND, under SINGLE PLAYER → SAVED GAMES; saving is off in multiplayer.</div>
+  <div class="note"><b>Latest: Christmas update + v0.1.275 (25 Dec 2026).</b> Big battles run much faster (a second core on Windows; ~6 GB free RAM, 8 GB on the largest maps), <b>Realistic Autumn V2</b> is the new default map generator, and you can <b>pull down your own buildings</b> for a half refund (press PULL DOWN twice, select soldiers, right-click). A new AI commander, <b>GAMBIT</b>, gathers his army, flanks and raids bases in skirmish. From v0.1.261: tank Direct Fire (F) and reverse paths you draw; from v0.1.256: saved games in single player.</div>
 
   <section class="blk">
     <h2><span class="idx">03</span>The units you will actually use first</h2>
@@ -432,7 +434,7 @@ tips_body = """
       <li><b>Right-click a drone operator to fly the drone yourself;</b> press Esc while it is in the air for the expanded controls.</li>
       <li><b>Vehicles rearm themselves at the FOB.</b> Build one close enough to the front and you won't have to drag them back.</li>
     </ol>
-    <div class="note"><b>New in v0.1.261 (21 Dec):</b> tanks get <b>Direct Fire</b> (select, press F, aim, left-click) and <b>reverse along a path you draw</b>; Rebels can dig a <b>tunnel barracks</b> into a tunnel wall; soldiers run to nearby cover before going prone, and units now tell you why they cannot fire. Since v0.1.256 you can also save a single-player match from the pause menu — skirmish, sandbox, FRONTLINES and DEFEND (saving is off in multiplayer).</div>
+    <div class="note"><b>New in the Christmas update and v0.1.275 (25 Dec):</b> big battles run much faster on a second core; new <b>Realistic Autumn V2</b> maps; you can <b>pull down your own buildings</b> for half the cost back (press PULL DOWN twice, then right-click with soldiers selected); the army cap is off by default; and a new AI commander, <b>GAMBIT</b>, gathers his army, flanks and raids your base in skirmish. Tanks still have Direct Fire (F) and drawn reverse paths from v0.1.261.</div>
   </section>
 
   <section class="blk">
@@ -476,7 +478,7 @@ units_body = """
 
   <div class="note"><b>How to read the source tags.</b> <span class="src">Steam</span> = named or described on the official Steam store page. <span class="src">Community</span> = named by players on r/DefiladeRTS in week one; the official name may differ. Numbers are deliberately not listed — Early Access balance moves.</div>
 
-  <div class="note"><b>Latest balance — v0.1.250 (18 Dec 2026).</b> Tanks: ~20% stronger (3 front shells or 4 rockets to destroy), main gun range +10% (115 m at infantry, 264 m at vehicles) and a stronger hull machine gun. BMP &amp; Bradley: range +20% (cannon 115 m; missile 216 m, 194 m in skirmish); a tank shell destroys a BMP-3, the Bradley still takes 2. Mortars: range doubled to 250 m in every mode except FRONTLINES. v0.1.261 (21 Dec) added no stat changes — it brought back tank Direct Fire and drawn reverse paths. Full log in the <a href="/#patch-notes">patch notes</a>.</div>
+  <div class="note"><b>Latest balance — v0.1.250 (18 Dec 2026).</b> Tanks: ~20% stronger (3 front shells or 4 rockets to destroy), main gun range +10% (115 m at infantry, 264 m at vehicles) and a stronger hull machine gun. BMP &amp; Bradley: range +20% (cannon 115 m; missile 216 m, 194 m in skirmish); a tank shell destroys a BMP-3, the Bradley still takes 2. Mortars: range doubled to 250 m in every mode except FRONTLINES. v0.1.261, the Christmas update (25 Dec) and v0.1.275 added no stat changes — they brought back tank Direct Fire, much faster big battles, new map generation, pull-down refunds and a new AI commander. Full log in the <a href="/#patch-notes">patch notes</a>.</div>
 
   <section class="blk">
     <h2><span class="idx">01</span>Infantry and squads</h2>
@@ -627,7 +629,7 @@ rel_body = """
 """ + crumbs("Release") + """
   <div class="pagehead">
     <h1>Defilade Release Date, Price &amp; Platforms</h1>
-    <p class="lede">Defilade is out now in Early Access on Steam. Here is the exact release date, the price, the platforms, the languages, the demo situation and how the first week went — checked 23 December 2026.</p>
+    <p class="lede">Defilade is out now in Early Access on Steam. Here is the exact release date, the price, the platforms, the languages, the demo situation and how the first week went — checked 26 December 2026.</p>
   </div>
 
   <section class="blk">
@@ -663,7 +665,7 @@ rel_body = """
     <ul>
       <li><b>It opened very hot on Steam</b> — Defilade is sitting in the top of Steam's US top-sellers list in its first day.</li>
       <li><b>5,162 Steam user reviews</b> by 21 December 2026 — up from 3,414 on 18 December and 1,158 on 16 December.</li>
-      <li><b>Patches keep coming:</b> seven patches shipped by 23 December — through v0.1.261 (tank Direct Fire, drawn reverse paths, Rebel tunnel barracks). Balance keeps moving; see the <a href="/#patch-notes">patch notes</a>.</li>
+      <li><b>Patches keep coming:</b> nine updates shipped by 25 December — through v0.1.261 (tank Direct Fire, drawn reverse paths, Rebel tunnel barracks), the Christmas speed update and v0.1.275 (GAMBIT AI commander). Balance keeps moving; see the <a href="/#patch-notes">patch notes</a>.</li>
       <li><b>Community activity:</b> an active r/DefiladeRTS subreddit with tips threads, and several YouTube how-to-play guides within 24 hours of release.</li>
     </ul>
     <p>If you want a quick verdict before buying: read the <a href="/tips/">tips page</a> — it doubles as a list of what the game actually asks of you.</p>
@@ -946,7 +948,7 @@ SITE_GEO = {
         "Developer: RBGames. Three factions: West, East and Rebels. Full audio in English and Simplified Chinese.",
         "Core mechanic: a smart AI soldier system - soldiers take cover on their own instead of being click-positioned.",
         "Steam user reviews: 5,162 as of 21 December 2026 (6 days after launch).",
-        "Seven patches in the first week: v0.1.256 (20 December 2026) added saved games; v0.1.261 (21 December 2026) brought back tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks. The standalone demo was decommissioned on 19 December 2026.",
+        "Nine updates by 25 December 2026: v0.1.256 (20 Dec) added saved games; v0.1.261 (21 Dec) brought back tank Direct Fire, drawn reverse paths and a Rebel tunnel barracks; the Christmas update (25 Dec) made big battles much faster, added Realistic Autumn V2 maps and pull-down refunds; v0.1.275 (25 Dec) added the GAMBIT AI commander. Infantry mode is coming to single player. The standalone demo was decommissioned on 19 December 2026.",
     ],
     "note": "Independent fan guide, not affiliated with RBGames or Steam. Early Access means units, prices and balance change between patches.",
 }
