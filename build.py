@@ -887,13 +887,14 @@ for _slug, _t, _d, _b in _legal:
 with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
     f.write("User-agent: *\nAllow: /\n\n# AI search and assistant crawlers are welcome\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: meta-externalagent\nUser-agent: Bytespider\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % BASE)
 
+LAST_MOD = "2026-12-27"  # date the visible content was last changed
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-      '  <url><loc>%s/</loc><lastmod>2026-12-20</lastmod></url>' % BASE]
+      '  <url><loc>%s/</loc><lastmod>%s</lastmod></url>' % (BASE, LAST_MOD)]
 for s in ["how-to-play", "tips", "units", "factions", "release-date", "mods"]:
-    sm.append('  <url><loc>%s/%s/</loc><lastmod>2026-12-20</lastmod></url>' % (BASE, s))
+    sm.append('  <url><loc>%s/%s/</loc><lastmod>%s</lastmod></url>' % (BASE, s, LAST_MOD))
 for s in ["about", "contact", "privacy-policy", "terms"]:
-    sm.append('  <url><loc>%s/%s/</loc><lastmod>2026-12-20</lastmod></url>' % (BASE, s))
+    sm.append('  <url><loc>%s/%s/</loc><lastmod>%s</lastmod></url>' % (BASE, s, LAST_MOD))
 sm.append('</urlset>')
 with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
     f.write("\n".join(sm) + "\n")
